@@ -1,0 +1,4 @@
+﻿  Lab_04_3.cpp
+C:\Student\Lab_04_3\Lab_04_3.cpp(15,30): warning C4101: 'B': unreferenced local variable
+C:\Student\Lab_04_3\Lab_04_3.cpp(15,27): warning C4101: 'A': unreferenced local variable
+  Lab_04_3.vcxproj -> C:\Student\Lab_04_3\x64\Debug\Lab_04_3.exe
